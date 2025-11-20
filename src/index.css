@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Roboto:wght@400;500&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Outfit', 'Roboto', Arial, sans-serif;
+  background-color: #fff;
+  color: #202124;
+  overflow-x: hidden;
+}
+
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-section-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  /* Full viewport height for the first section */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.hero-content-layer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.particle-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Removed .content-wrapper as it is replaced by .hero-content-layer */
+
+/* Header Styles */
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: transparent;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 22px;
+  color: #5f6368;
+}
+
+.google-logo {
+  height: 24px;
+}
+
+.product-name {
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 400;
+  color: #5f6368;
+  position: relative;
+  top: -1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-links a:hover {
+  color: #202124;
+}
+
+.dropdown-arrow {
+  font-size: 10px;
+}
+
+.download-btn {
+  background-color: #202124;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 24px;
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s;
+}
+
+.download-btn:hover {
+  background-color: #3c4043;
+}
+
+.download-icon {
+  font-size: 12px;
+}
+
+/* Hero Styles */
+.main-hero-content {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 100px;
+}
+
+.hero-content {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.hero-brand-text {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: #202124;
+}
+
+.success-message {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: #202124;
+  margin: 0 0 16px 0;
+  line-height: 1.3;
+}
+
+.redirect-text {
+  font-size: 14px;
+  color: #5f6368;
+  margin-bottom: 32px;
+}
+
+.click-here-link {
+  color: #1a73e8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.click-here-link:hover {
+  text-decoration: underline;
+}
+
+.hero-footer-links {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.hero-footer-links a {
+  color: #1a73e8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero-footer-links a:hover {
+  text-decoration: underline;
+}
+
+.separator {
+  color: #dadce0;
+}
+
+/* Experience Liftoff Section */
+.liftoff-container {
+  background-color: #fff;
+  padding: 80px 40px 40px;
+  position: relative;
+  z-index: 2;
+  /* Ensure it sits on top if there's any overlap */
+}
+
+.liftoff-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.liftoff-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 100px;
+}
+
+.liftoff-title {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  margin: 0;
+  color: #202124;
+}
+
+.liftoff-links {
+  display: flex;
+  gap: 100px;
+  padding-right: 100px;
+}
+
+.link-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.column-header {
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #202124;
+  margin-bottom: 8px;
+}
+
+.link-column a {
+  text-decoration: none;
+  color: #202124;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.link-column a:hover {
+  text-decoration: underline;
+}
+
+.massive-text-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 100px;
+  overflow: hidden;
+}
+
+.massive-text {
+  font-family: 'Outfit', sans-serif;
+  font-size: 22vw;
+  line-height: 1;
+  font-weight: 500;
+  margin: 0;
+  letter-spacing: -0.04em;
+  color: #101010;
+  white-space: nowrap;
+  /* Prevent wrapping */
+  display: inline-block;
+  transform: translateY(10px);
+  /* Slight adjustment to push it down if it feels lifted */
+}
+
+.bottom-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 40px;
+}
+
+.google-logo-text {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 24px;
+  color: #5f6368;
+  font-weight: 500;
+}
+
+.footer-right {
+  display: flex;
+  gap: 30px;
+}
+
+.footer-right a {
+  text-decoration: none;
+  color: #5f6368;
+  font-size: 13px;
+}
+
+.footer-right a:hover {
+  color: #202124;
+}
